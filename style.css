@@ -1,0 +1,481 @@
+html {
+    scroll-behavior: smooth;
+    overflow-y: scroll;
+    /* Allow vertical scroll for next sections */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #000;
+    color: white;
+    margin: 0;
+    overflow-x: hidden;
+    /* Prevent sideways wobble */
+    cursor: none;
+}
+
+#cursor-dot {
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 101;
+}
+
+#cursor-outline {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 100;
+}
+
+.grain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: 50;
+    background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+}
+
+/* Add this if you haven't already */
+section {
+    border-color: rgba(255, 255, 255, 0.05);
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 12vw, 8rem);
+    line-height: 0.8;
+    letter-spacing: -0.06em;
+}
+
+.scroll-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    height: 100vh;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.scroll-item {
+    min-width: 100vw;
+    height: 100vh;
+    scroll-snap-align: start;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    overflow: hidden;
+}
+
+.slide-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    transform: scale(1.2);
+    opacity: 0;
+    transition: transform 1.5s cubic-bezier(0.2, 0, 0.2, 1), opacity 1.2s ease;
+}
+
+.active-slide .slide-bg {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.progress-bar-container {
+    height: 2px;
+    flex-grow: 1;
+    background: rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+@keyframes lineDraw {
+    from {
+        transform: scaleY(0);
+    }
+
+    to {
+        transform: scaleY(1);
+    }
+}
+
+.animate-line-draw {
+    animation: lineDraw 3s ease-out forwards;
+    animation-play-state: paused;
+    /* Triggered by JS */
+}
+
+.reveal.active .animate-line-draw {
+    animation-play-state: running;
+}
+
+
+/* Skill Pill Hover effect */
+.cursor-default {
+    cursor: default;
+}
+
+.flex-wrap span {
+    transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flex-wrap span:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+/* 1. Ticker Animation */
+@keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+    animation: ticker 30s linear infinite;
+    display: inline-flex;
+}
+
+/* Pause ticker on hover for readability */
+.animate-ticker:hover {
+    animation-play-state: paused;
+}
+
+/* 2. CTA Button Glow */
+.hover\:bg-blue-600:hover {
+    box-shadow: 0 0 40px rgba(37, 99, 235, 0.4);
+}
+
+/* 3. Section Transition */
+section {
+    border-color: rgba(255, 255, 255, 0.05);
+}
+
+.gsap-reveal {
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+@keyframes pulse-soft {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(2.5); opacity: 0; }
+}
+
+.animate-pulse {
+    position: relative;
+}
+
+.animate-pulse::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: inherit;
+    border-radius: inherit;
+    animation: pulse-soft 2s infinite;
+}
+
+
+/* Engagement Card 3D Feel */
+.group {
+    perspective: 1000px;
+}
+
+.group:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Smooth tracking expand for the links */
+.group a {
+    transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover a {
+    color: white;
+}
+
+/* Faster Ticker for Technical Arsenal */
+@keyframes ticker-fast {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.animate-ticker-fast {
+    /* Increase from 15s to 25s or 30s to account for the longer list */
+    animation: ticker-fast 30s linear infinite; 
+}
+/* manifesto number hover */
+.group:hover p {
+    opacity: 100%;
+    color: white;
+    transition: all 0.5s ease;
+}
+
+
+/* The 'Reveal' State */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform, opacity;
+}
+
+/* The 'Active' State (Triggered by JS) */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Hover effect enhancement */
+.group:hover {
+    transform: translateY(-10px) !important;
+    transition: transform 0.4s ease;
+}
+
+@keyframes scanline {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(400%); }
+}
+
+.animate-scanline {
+    animation: scanline 4s linear infinite;
+}
+
+.cursor-crosshair {
+    cursor: crosshair;
+}
+
+
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+.animate-ping {
+  animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+
+/* Custom Active Filter Style */
+.active-filter {
+    background: rgba(59, 130, 246, 0.1);
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+}
+
+/* Hover refinement */
+.filter-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Grid background logic */
+section {
+    background-attachment: fixed; /* Keeps grid lines static while scrolling */
+}
+
+/* Removal of pulsing animations as requested */
+.animate-pulse {
+    animation: none !important;
+    display: none;
+}
+
+
+/* 1. Fix the Navigation Glass Effect */
+nav {
+    /* Increased blur and slight transparency for a premium feel */
+    backdrop-filter: blur(200px);
+    -webkit-backdrop-filter: blur(20px);
+    background-color: rgba(0, 0, 0, 0.4); 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+
+#mobile-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(5, 5, 5, 0.98);
+    z-index: 999;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    /* Starting State */
+    opacity: 0;
+    visibility: hidden; /* Added this to prevent clicks when closed */
+    pointer-events: none;
+    transform: translateY(100px); /* Subtle slide down effect */
+    
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#mobile-overlay.active {
+    opacity: 100;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0px); /* Slide down into view */
+}
+
+
+/* =========================================================
+   LIGHT THEME OVERRIDES (toggled via html.light-theme)
+   ========================================================= */
+html.light-theme body {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+html.light-theme #cursor-dot {
+    background: #0f172a;
+}
+
+html.light-theme #cursor-outline {
+    border-color: rgba(15, 23, 42, 0.35);
+}
+
+html.light-theme .grain {
+    opacity: 0.025;
+}
+
+html.light-theme nav {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+    color: #0f172a;
+}
+
+html.light-theme nav #line1,
+html.light-theme nav #line2 {
+    background-color: #0f172a;
+}
+
+html.light-theme #mobile-overlay {
+    background-color: rgba(248, 250, 252, 0.98);
+    color: #0f172a;
+}
+
+html.light-theme .bg-black {
+    background-color: #ffffff !important;
+}
+
+html.light-theme .bg-\[\#050505\] {
+    background-color: #f8fafc !important;
+}
+
+html.light-theme .bg-\[\#080808\],
+html.light-theme .bg-\[\#0a0a0a\] {
+    background-color: #f1f5f9 !important;
+}
+
+html.light-theme .bg-white\/\[0\.01\],
+html.light-theme .bg-white\/\[0\.02\],
+html.light-theme .bg-white\/\[0\.03\],
+html.light-theme .bg-white\/5 {
+    background-color: #ffffff !important;
+}
+
+html.light-theme .bg-white\/10,
+html.light-theme .bg-zinc-800 {
+    background-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light-theme .border-white\/5,
+html.light-theme .border-white\/10,
+html.light-theme .border-white\/20,
+html.light-theme .border-white {
+    border-color: rgba(15, 23, 42, 0.14) !important;
+}
+
+html.light-theme .text-white\/20,
+html.light-theme .text-white\/40,
+html.light-theme .text-white\/60 {
+    color: #475569 !important;
+}
+
+html.light-theme .text-white\/\[0\.01\],
+html.light-theme .text-white\/\[0\.02\],
+html.light-theme .text-white\/5 {
+    color: rgba(15, 23, 42, 0.05) !important;
+}
+
+html.light-theme .text-blue-400 { color: #2563eb !important; }
+html.light-theme .text-purple-400 { color: #9333ea !important; }
+html.light-theme .text-green-400 { color: #16a34a !important; }
+html.light-theme .text-emerald-400 { color: #059669 !important; }
+html.light-theme .text-sky-400 { color: #0284c7 !important; }
+html.light-theme .text-rose-400 { color: #e11d48 !important; }
+html.light-theme .text-amber-400 { color: #d97706 !important; }
+html.light-theme .text-violet-400 { color: #7c3aed !important; }
+html.light-theme .text-cyan-400 { color: #0891b2 !important; }
+
+/* Keep headings and body text crisp in light mode */
+html.light-theme h1,
+html.light-theme h3,
+html.light-theme h4,
+html.light-theme h5,
+html.light-theme h6 {
+    color: #0f172a;
+}
+
+/* Home hero slider light overlay */
+html.light-theme .scroll-item .slide-bg img {
+    filter: brightness(1.05);
+    opacity: 0.22;
+}
+
+html.light-theme .scroll-item .slide-bg > div {
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.35)) !important;
+}
+
+html.light-theme .scroll-item .cta-btn {
+    color: #0f172a;
+}
+
+/* Inverted buttons in light mode */
+html.light-theme .bg-white.text-black {
+    background-color: #0f172a !important;
+    color: #ffffff !important;
+}
+
+html.light-theme .hover\:bg-white:hover {
+    background-color: #0f172a !important;
+    color: #ffffff !important;
+}
+
+html.light-theme .group:hover a {
+    color: inherit;
+}
+
+html.light-theme .group:hover p {
+    color: inherit;
+}
+
+/* Keep works.html dark photo cards readable in light mode */
+html.light-theme .project-card .aspect-\[16\/10\],
+html.light-theme .project-card .aspect-\[16\/10\] h4,
+html.light-theme .project-card .aspect-\[16\/10\] p,
+html.light-theme .project-card .aspect-\[16\/10\] span {
+    color: #ffffff !important;
+}

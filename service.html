@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upsaclify | Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body class="select-none">
+
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+    <div class="grain"></div>
+
+    <header id="nav-placeholder"></header>
+
+
+
+    <section
+        class="relative min-h-screen flex flex-col justify-center bg-[#050505] px-6 md:px-24 pt-32 pb-20 overflow-hidden">
+
+        <div class="absolute inset-0 opacity-[0.03] pointer-events-none"
+            style="background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 50px 50px;">
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full relative z-10">
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-end">
+
+                <div class="gsap-reveal opacity-0 translate-y-10">
+                    <h2 class="text-[10px] uppercase tracking-[0.8em] text-blue-500 font-black mb-8">Service
+                        Architecture</h2>
+                    <h1 class="text-6xl md:text-8xl font-black tracking-tighter leading-[0.85] mb-12">
+                        SCALING <br> THROUGH <br> <span class="text-white/20 italic">PRECISION.</span>
+                    </h1>
+                    <p class="max-w-md text-sm opacity-40 leading-relaxed uppercase tracking-widest text-[11px]">
+                        We build high-availability systems and data-driven marketing engines designed for one thing:
+                        predictable revenue growth.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 gsap-reveal opacity-0 translate-y-20"
+                    style="transition-delay: 400ms;">
+
+                    <div
+                        class="p-8 border border-white/10 bg-white/[0.02] hover:bg-blue-600/10 hover:border-blue-500/50 transition-all duration-500 group">
+                        <i
+                            class="fa-solid fa-layer-group text-blue-500 mb-6 text-xl opacity-50 group-hover:opacity-100"></i>
+                        <h4 class="text-xs font-black uppercase tracking-[0.3em] mb-2">Engineering</h4>
+                        <p class="text-[9px] opacity-30 uppercase tracking-widest leading-loose">Django / React / Mobile
+                        </p>
+                    </div>
+
+                    <div
+                        class="p-8 border border-white/10 bg-white/[0.02] hover:bg-green-600/10 hover:border-green-500/50 transition-all duration-500 group">
+                        <i
+                            class="fa-solid fa-chart-line text-green-500 mb-6 text-xl opacity-50 group-hover:opacity-100"></i>
+                        <h4 class="text-xs font-black uppercase tracking-[0.3em] mb-2">Growth</h4>
+                        <p class="text-[9px] opacity-30 uppercase tracking-widest leading-loose">PPC / SEO / Conversion
+                        </p>
+                    </div>
+
+                    <div
+                        class="p-8 border border-white/10 bg-white/[0.02] hover:bg-purple-600/10 hover:border-purple-500/50 transition-all duration-500 group">
+                        <i
+                            class="fa-solid fa-robot text-purple-500 mb-6 text-xl opacity-50 group-hover:opacity-100"></i>
+                        <h4 class="text-xs font-black uppercase tracking-[0.3em] mb-2">Automation</h4>
+                        <p class="text-[9px] opacity-30 uppercase tracking-widest leading-loose">API / CRM / Workflows
+                        </p>
+                    </div>
+
+                    <div
+                        class="p-8 border border-white/10 bg-white/[0.02] hover:bg-orange-600/10 hover:border-orange-500/50 transition-all duration-500 group">
+                        <i
+                            class="fa-solid fa-compass text-orange-500 mb-6 text-xl opacity-50 group-hover:opacity-100"></i>
+                        <h4 class="text-xs font-black uppercase tracking-[0.3em] mb-2">Strategy</h4>
+                        <p class="text-[9px] opacity-30 uppercase tracking-widest leading-loose">Audit / Roadmap / ROI
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="mt-32 pt-12 border-t border-white/5 flex flex-wrap gap-20 gsap-reveal opacity-0 translate-y-10">
+                <div>
+                    <span class="block text-2xl font-black tracking-tighter">99.9%</span>
+                    <span class="text-[8px] uppercase tracking-[0.4em] opacity-30 font-bold">Uptime Target</span>
+                </div>
+                <div>
+                    <span class="block text-2xl font-black tracking-tighter">3.2x</span>
+                    <span class="text-[8px] uppercase tracking-[0.4em] opacity-30 font-bold">Avg. ROAS Increase</span>
+                </div>
+                <div>
+                    <span class="block text-2xl font-black tracking-tighter">24hr</span>
+                    <span class="text-[8px] uppercase tracking-[0.4em] opacity-30 font-bold">System Monitoring</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="absolute -right-20 top-1/4 opacity-10 blur-3xl w-96 h-96 bg-blue-600 rounded-full"></div>
+    </section>
+
+
+    
+
+    <section class="relative z-10 bg-[#050505] py-32 px-6 md:px-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="reveal mb-24">
+                <h3 class="text-4xl md:text-6xl font-black tracking-tighter leading-none">
+                    ENGINEERING <br> <span class="text-white/20 italic">SOLUTIONS.</span>
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-1 px-0 bg-white/5 border border-white/5">
+
+                <div class="bg-[#050505] p-12 hover:bg-white/[0.02] transition-colors reveal group">
+                    <span class="text-[10px] font-black text-blue-500 tracking-[0.4em] mb-8 block">01 /
+                        DEVELOPMENT</span>
+                    <h4 class="text-3xl font-black tracking-tighter mb-6">High-Performance <br> Web & Mobile</h4>
+                    <ul class="space-y-4 mb-10">
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Scalable Django Architectures
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> React & React Native Apps
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> API First Development
+                        </li>
+                    </ul>
+                    <div
+                        class="pt-6 border-t border-white/5 flex gap-4 grayscale opacity-30 group-hover:grayscale-0 group-hover:opacity-100 transition-all">
+                        <i class="fa-brands fa-python text-xl"></i>
+                        <i class="fa-brands fa-react text-xl"></i>
+                        <i class="fa-brands fa-node-js text-xl"></i>
+                    </div>
+                </div>
+
+                <div class="bg-[#050505] p-12 hover:bg-white/[0.02] transition-colors reveal group"
+                    style="transition-delay: 150ms;">
+                    <span class="text-[10px] font-black text-green-500 tracking-[0.4em] mb-8 block">02 / GROWTH</span>
+                    <h4 class="text-3xl font-black tracking-tighter mb-6">Data-Driven <br> Acquisition</h4>
+                    <ul class="space-y-4 mb-10">
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span> Google Ads Management
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span> Conversion Rate Optimization
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span> Advanced SEO Strategy
+                        </li>
+                    </ul>
+                    <div
+                        class="pt-6 border-t border-white/5 flex gap-4 grayscale opacity-30 group-hover:grayscale-0 group-hover:opacity-100 transition-all">
+                        <i class="fa-brands fa-google text-xl"></i>
+                        <i class="fa-solid fa-magnifying-glass-chart text-xl"></i>
+                        <i class="fa-solid fa-bolt text-xl"></i>
+                    </div>
+                </div>
+
+                <div class="bg-[#050505] p-12 hover:bg-white/[0.02] transition-colors reveal group">
+                    <span class="text-[10px] font-black text-purple-500 tracking-[0.4em] mb-8 block">03 /
+                        AUTOMATION</span>
+                    <h4 class="text-3xl font-black tracking-tighter mb-6">Workflow <br> Optimization</h4>
+                    <ul class="space-y-4 mb-10">
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-purple-500 rounded-full"></span> CRM & 3CX Integrations
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-purple-500 rounded-full"></span> Lead Pipeline Automation
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-purple-500 rounded-full"></span> Custom Data Dashboards
+                        </li>
+                    </ul>
+                    <div
+                        class="pt-6 border-t border-white/5 flex gap-4 grayscale opacity-30 group-hover:grayscale-0 group-hover:opacity-100 transition-all">
+                        <i class="fa-solid fa-gears text-xl"></i>
+                        <i class="fa-solid fa-database text-xl"></i>
+                        <i class="fa-solid fa-terminal text-xl"></i>
+                    </div>
+                </div>
+
+                <div class="bg-[#050505] p-12 hover:bg-white/[0.02] transition-colors reveal group"
+                    style="transition-delay: 150ms;">
+                    <span class="text-[10px] font-black text-orange-500 tracking-[0.4em] mb-8 block">04 /
+                        STRATEGY</span>
+                    <h4 class="text-3xl font-black tracking-tighter mb-6">Architectural <br> Consulting</h4>
+                    <ul class="space-y-4 mb-10">
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span> Business Tech Audits
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span> Scaling Roadmaps
+                        </li>
+                        <li class="text-[11px] uppercase tracking-widest opacity-40 flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span> ROI Modeling & Analysis
+                        </li>
+                    </ul>
+                    <div
+                        class="pt-6 border-t border-white/5 flex gap-4 grayscale opacity-30 group-hover:grayscale-0 group-hover:opacity-100 transition-all">
+                        <i class="fa-solid fa-chess-knight text-xl"></i>
+                        <i class="fa-solid fa-chart-area text-xl"></i>
+                        <i class="fa-solid fa-microchip text-xl"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-10 bg-[#080808] py-32 px-6 md:px-24 overflow-hidden">
+        <div
+            class="absolute top-0 right-0 text-[20vw] font-black text-white/[0.02] leading-none select-none pointer-events-none -translate-y-1/4">
+            STACK
+        </div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+
+                <div class="reveal">
+                    <h2
+                        class="text-[10px] uppercase tracking-[0.8em] text-blue-500 font-black mb-8 text-center lg:text-left">
+                        The Pipeline</h2>
+                    <h3
+                        class="text-4xl md:text-6xl font-black tracking-tighter leading-tight mb-8 text-center lg:text-left">
+                        BUILT ON <span class="text-blue-500">RESILIENT</span> <br> INFRASTRUCTURE.
+                    </h3>
+                    <p
+                        class="text-xs md:text-sm opacity-40 leading-relaxed uppercase tracking-widest mb-12 text-center lg:text-left max-w-xl mx-auto lg:mx-0">
+                        We don't believe in generic templates. Every solution is architected from the ground up using
+                        enterprise-grade languages and frameworks, ensuring your business remains fast, secure, and
+                        infinitely scalable.
+                    </p>
+
+                    <div class="flex justify-center lg:justify-start">
+                        <a href="#contact" class="flex items-center gap-6 group interactive">
+                            <div
+                                class="w-12 h-px bg-white/20 group-hover:w-20 group-hover:bg-blue-500 transition-all duration-500">
+                            </div>
+                            <span class="text-[10px] font-black uppercase tracking-[0.4em]">Request a Technical
+                                Audit</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 reveal" style="transition-delay: 200ms;">
+
+                    <div
+                        class="aspect-square bg-white/[0.03] border border-white/5 flex flex-col items-center justify-center p-6 group hover:border-blue-500/50 transition-colors">
+                        <i
+                            class="fa-brands fa-python text-3xl mb-4 opacity-20 group-hover:opacity-100 group-hover:text-blue-500 transition-all"></i>
+                        <span class="text-[9px] font-black uppercase tracking-widest opacity-40">Python / Django</span>
+                    </div>
+
+                    <div
+                        class="aspect-square bg-white/[0.03] border border-white/5 flex flex-col items-center justify-center p-6 group hover:border-blue-500/50 transition-colors">
+                        <i
+                            class="fa-brands fa-react text-3xl mb-4 opacity-20 group-hover:opacity-100 group-hover:text-blue-500 transition-all"></i>
+                        <span class="text-[9px] font-black uppercase tracking-widest opacity-40">React Native</span>
+                    </div>
+
+                    <div
+                        class="aspect-square bg-white/[0.03] border border-white/5 flex flex-col items-center justify-center p-6 group hover:border-blue-500/50 transition-colors">
+                        <i
+                            class="fa-brands fa-node-js text-3xl mb-4 opacity-20 group-hover:opacity-100 group-hover:text-blue-500 transition-all"></i>
+                        <span class="text-[9px] font-black uppercase tracking-widest opacity-40">Node.js</span>
+                    </div>
+
+                    <div
+                        class="aspect-square bg-white/[0.03] border border-white/5 flex flex-col items-center justify-center p-6 group hover:border-blue-500/50 transition-colors">
+                        <i
+                            class="fa-brands fa-google text-3xl mb-4 opacity-20 group-hover:opacity-100 group-hover:text-blue-500 transition-all"></i>
+                        <span class="text-[9px] font-black uppercase tracking-widest opacity-40">Google Ads /
+                            P-Max</span>
+                    </div>
+
+                    <div
+                        class="aspect-square bg-white/[0.03] border border-white/5 flex flex-col items-center justify-center p-6 group hover:border-blue-500/50 transition-colors">
+                        <i
+                            class="fa-solid fa-server text-3xl mb-4 opacity-20 group-hover:opacity-100 group-hover:text-blue-500 transition-all"></i>
+                        <span class="text-[9px] font-black uppercase tracking-widest opacity-40">Linux / SSH</span>
+                    </div>
+
+                    <div
+                        class="aspect-square bg-white/[0.03] border border-white/5 flex flex-col items-center justify-center p-6 group hover:border-blue-500/50 transition-colors">
+                        <i
+                            class="fa-solid fa-database text-3xl mb-4 opacity-20 group-hover:opacity-100 group-hover:text-blue-500 transition-all"></i>
+                        <span class="text-[9px] font-black uppercase tracking-widest opacity-40">PostgreSQL</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="relative z-10 bg-[#050505] py-32 px-6 md:px-24 border-t border-white/5 overflow-hidden">
+
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal mb-24">
+                <h2 class="text-[10px] uppercase tracking-[0.8em] text-blue-500 font-black mb-8">System Deployment</h2>
+                <h3 class="text-4xl md:text-6xl font-black tracking-tighter leading-none">
+                    FOUR STEPS TO <br> <span class="text-white/20 italic">MARKET DOMINANCE.</span>
+                </h3>
+            </div>
+
+            <div class="relative">
+                <div
+                    class="absolute left-[15px] md:left-1/2 top-0 bottom-0 w-[1px] bg-gradient-to-b from-blue-500 via-purple-500 to-transparent opacity-20">
+                </div>
+
+                <div class="space-y-24">
+
+                    <div class="relative flex flex-col md:flex-row items-center reveal">
+                        <div class="flex-1 md:text-right md:pr-20 mb-8 md:mb-0">
+                            <h4 class="text-2xl font-black tracking-tighter mb-4 uppercase">01. Discovery Audit</h4>
+                            <p
+                                class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest max-w-sm md:ml-auto">
+                                We deep-dive into your current tech stack and Google Ads history to identify "leaks" in
+                                your conversion funnel.
+                            </p>
+                        </div>
+                        <div
+                            class="absolute left-0 md:left-1/2 -translate-x-1/2 w-8 h-8 bg-black border-2 border-blue-500 rounded-full z-10 flex items-center justify-center">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full animate-pulse"></div>
+                        </div>
+                        <div class="flex-1 md:pl-20"></div>
+                    </div>
+
+                    <div class="relative flex flex-col md:flex-row items-center reveal"
+                        style="transition-delay: 200ms;">
+                        <div class="flex-1 md:pr-20"></div>
+                        <div
+                            class="absolute left-0 md:left-1/2 -translate-x-1/2 w-8 h-8 bg-black border-2 border-white/10 rounded-full z-10 flex items-center justify-center">
+                            <div class="w-2 h-2 bg-white/20 rounded-full"></div>
+                        </div>
+                        <div class="flex-1 md:pl-20 mt-8 md:mt-0">
+                            <h4 class="text-2xl font-black tracking-tighter mb-4 uppercase">02. Infrastructure Build
+                            </h4>
+                            <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest max-w-sm">
+                                Deployment of custom Django/React components and CRM automations. We build the engine
+                                before we add the fuel.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="relative flex flex-col md:flex-row items-center reveal">
+                        <div class="flex-1 md:text-right md:pr-20 mb-8 md:mb-0">
+                            <h4 class="text-2xl font-black tracking-tighter mb-4 uppercase">03. Growth Injection</h4>
+                            <p
+                                class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest max-w-sm md:ml-auto">
+                                Launching high-intent PPC campaigns and SEO workflows designed to feed your new
+                                high-performance infrastructure.
+                            </p>
+                        </div>
+                        <div
+                            class="absolute left-0 md:left-1/2 -translate-x-1/2 w-8 h-8 bg-black border-2 border-green-500 rounded-full z-10 flex items-center justify-center">
+                            <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+                        </div>
+                        <div class="flex-1 md:pl-20"></div>
+                    </div>
+
+                    <div class="relative flex flex-col md:flex-row items-center reveal"
+                        style="transition-delay: 200ms;">
+                        <div class="flex-1 md:pr-20"></div>
+                        <div
+                            class="absolute left-0 md:left-1/2 -translate-x-1/2 w-8 h-8 bg-black border-2 border-white/10 rounded-full z-10 flex items-center justify-center">
+                            <div class="w-2 h-2 bg-white/20 rounded-full"></div>
+                        </div>
+                        <div class="flex-1 md:pl-20 mt-8 md:mt-0">
+                            <h4 class="text-2xl font-black tracking-tighter mb-4 uppercase">04. 24/7 Monitoring</h4>
+                            <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest max-w-sm">
+                                Ongoing optimization, server maintenance, and lead-tracking to ensure the system scales
+                                with your business.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-10 bg-[#050505] py-32 px-6 md:px-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="reveal mb-20">
+                <h2 class="text-[10px] uppercase tracking-[0.8em] text-blue-500 font-black mb-8">Partnership Logic</h2>
+                <h3 class="text-4xl md:text-6xl font-black tracking-tighter leading-none">
+                    ENGAGEMENT <br> <span class="text-white/20 italic">STRUCTURES.</span>
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+                <div
+                    class="group relative p-12 bg-white/[0.02] border border-white/5 overflow-hidden reveal hover:border-blue-500/50 transition-all duration-700">
+                    <div
+                        class="absolute -right-20 -top-20 w-64 h-64 bg-blue-600/5 rounded-full blur-3xl group-hover:bg-blue-600/10 transition-all">
+                    </div>
+
+                    <div class="relative z-10">
+                        <div class="flex justify-between items-start mb-12">
+                            <span
+                                class="px-4 py-1 border border-blue-500/30 text-blue-400 text-[8px] uppercase tracking-widest font-black rounded-full">Focused
+                                Build</span>
+                            <i
+                                class="fa-solid fa-cube opacity-20 group-hover:rotate-45 group-hover:opacity-100 transition-all duration-700"></i>
+                        </div>
+
+                        <h4 class="text-3xl font-black tracking-tighter mb-6 uppercase">Fixed-Scope <br> Sprint</h4>
+                        <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest mb-10 max-w-xs">
+                            Ideal for specific infrastructure deployments, MVP builds, or technical audits with a
+                            defined start and end date.
+                            </li>
+
+                        <ul class="space-y-4 mb-12 border-t border-white/5 pt-8">
+                            <li
+                                class="text-[9px] uppercase tracking-[0.2em] font-bold opacity-60 flex items-center gap-3">
+                                <i class="fa-solid fa-check text-blue-500"></i> Defined Deliverables
+                            </li>
+                            <li
+                                class="text-[9px] uppercase tracking-[0.2em] font-bold opacity-60 flex items-center gap-3">
+                                <i class="fa-solid fa-check text-blue-500"></i> Milestone-Based Payments
+                            </li>
+                            <li
+                                class="text-[9px] uppercase tracking-[0.2em] font-bold opacity-60 flex items-center gap-3">
+                                <i class="fa-solid fa-check text-blue-500"></i> Post-Launch Support
+                            </li>
+                        </ul>
+
+                        <a href="mailto:hello@upsaclify.com"
+                            class="inline-block text-[10px] uppercase tracking-[0.4em] font-black border-b-2 border-blue-500 pb-2 hover:tracking-[0.6em] transition-all">Inquire
+                            for Project</a>
+                    </div>
+                </div>
+
+                <div class="group relative p-12 bg-white/[0.02] border border-white/5 overflow-hidden reveal hover:border-green-500/50 transition-all duration-700"
+                    style="transition-delay: 200ms;">
+                    <div
+                        class="absolute -right-20 -top-20 w-64 h-64 bg-green-600/5 rounded-full blur-3xl group-hover:bg-green-600/10 transition-all">
+                    </div>
+
+                    <div class="relative z-10">
+                        <div class="flex justify-between items-start mb-12">
+                            <span
+                                class="px-4 py-1 border border-green-500/30 text-green-400 text-[8px] uppercase tracking-widest font-black rounded-full">Continuous
+                                Growth</span>
+                            <i
+                                class="fa-solid fa-infinite opacity-20 group-hover:scale-125 group-hover:opacity-100 transition-all duration-700"></i>
+                        </div>
+
+                        <h4 class="text-3xl font-black tracking-tighter mb-6 uppercase">Retainer <br> Partnership</h4>
+                        <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest mb-10 max-w-xs">
+                            Dedicated bandwidth for ongoing development, PPC management, and conversion optimization to
+                            scale your revenue.
+                            </li>
+
+                        <ul class="space-y-4 mb-12 border-t border-white/5 pt-8">
+                            <li
+                                class="text-[9px] uppercase tracking-[0.2em] font-bold opacity-60 flex items-center gap-3">
+                                <i class="fa-solid fa-check text-green-500"></i> Priority Development Queue
+                            </li>
+                            <li
+                                class="text-[9px] uppercase tracking-[0.2em] font-bold opacity-60 flex items-center gap-3">
+                                <i class="fa-solid fa-check text-green-500"></i> Bi-Weekly Performance Audits
+                            </li>
+                            <li
+                                class="text-[9px] uppercase tracking-[0.2em] font-bold opacity-60 flex items-center gap-3">
+                                <i class="fa-solid fa-check text-green-500"></i> Unlimited Consultations
+                            </li>
+                        </ul>
+
+                        <a href="mailto:hello@upsaclify.com"
+                            class="inline-block text-[10px] uppercase tracking-[0.4em] font-black border-b-2 border-green-500 pb-2 hover:tracking-[0.6em] transition-all">Apply
+                            for Partnership</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-10 bg-[#050505] py-24 px-6 md:px-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="reveal mb-20">
+                <h2 class="text-[10px] uppercase tracking-[0.8em] text-blue-500 font-black mb-6">Our Specializations
+                </h2>
+                <h3 class="text-5xl md:text-8xl font-black tracking-tighter leading-none uppercase">
+                    Systems that <br> <span class="text-white/20 italic">Scale.</span>
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 border border-white/10">
+
+                <div class="bg-[#050505] p-10 group hover:bg-blue-600/5 transition-all duration-500">
+                    <div class="flex justify-between items-start mb-16">
+                        <span class="text-[10px] font-mono text-blue-500 font-bold">01 // Development</span>
+                        <i class="fa-solid fa-code text-white/20 group-hover:text-blue-500 transition-colors"></i>
+                    </div>
+                    <h4 class="text-2xl font-black tracking-tight mb-4 uppercase">Full-Stack Architecture</h4>
+                    <p class="text-[11px] leading-relaxed opacity-40 uppercase tracking-widest mb-8">
+                        Custom Django backends and React/Next.js frontends engineered for speed, security, and
+                        high-concurrency environments.
+                    </p>
+                    <ul class="space-y-2">
+                        <li
+                            class="text-[9px] font-bold opacity-30 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                            <span class="w-1 h-1 bg-blue-500 rounded-full"></span> API INTEGRATION
+                        </li>
+                        <li
+                            class="text-[9px] font-bold opacity-30 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                            <span class="w-1 h-1 bg-blue-500 rounded-full"></span> MOBILE (REACT NATIVE)
+                        </li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-[#050505] p-10 group hover:bg-purple-600/5 transition-all duration-500 border-l border-white/5 md:border-l-0 lg:border-l">
+                    <div class="flex justify-between items-start mb-16">
+                        <span class="text-[10px] font-mono text-purple-500 font-bold">02 // Marketing</span>
+                        <i
+                            class="fa-solid fa-chart-line text-white/20 group-hover:text-purple-500 transition-colors"></i>
+                    </div>
+                    <h4 class="text-2xl font-black tracking-tight mb-4 uppercase">Growth Optimization</h4>
+                    <p class="text-[11px] leading-relaxed opacity-40 uppercase tracking-widest mb-8">
+                        Data-driven Google Ads management focusing on negative keyword filtering, P-Max campaigns, and
+                        high-intent lead generation.
+                    </p>
+                    <ul class="space-y-2">
+                        <li
+                            class="text-[9px] font-bold opacity-30 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                            <span class="w-1 h-1 bg-purple-500 rounded-full"></span> SEM / PPC AUDITS
+                        </li>
+                        <li
+                            class="text-[9px] font-bold opacity-30 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                            <span class="w-1 h-1 bg-purple-500 rounded-full"></span> CONVERSION TRACKING
+                        </li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-[#050505] p-10 group hover:bg-green-600/5 transition-all duration-500 border-t border-white/5 lg:border-t-0 lg:border-l">
+                    <div class="flex justify-between items-start mb-16">
+                        <span class="text-[10px] font-mono text-green-500 font-bold">03 // Solutions</span>
+                        <i class="fa-solid fa-robot text-white/20 group-hover:text-green-500 transition-colors"></i>
+                    </div>
+                    <h4 class="text-2xl font-black tracking-tight mb-4 uppercase">Workflow Automation</h4>
+                    <p class="text-[11px] leading-relaxed opacity-40 uppercase tracking-widest mb-8">
+                        Streamlining business operations through custom script deployment, server-side cron jobs, and
+                        automated CRM syncs.
+                    </p>
+                    <ul class="space-y-2">
+                        <li
+                            class="text-[9px] font-bold opacity-30 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                            <span class="w-1 h-1 bg-green-500 rounded-full"></span> LINUX SYSADMIN
+                        </li>
+                        <li
+                            class="text-[9px] font-bold opacity-30 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                            <span class="w-1 h-1 bg-green-500 rounded-full"></span> SSH / SERVER DEPLOY
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    
+
+
+    <footer class="relative z-10 bg-[#080808] pt-32 pb-12 px-6 md:px-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-20 mb-24 reveal">
+                <div>
+                    <h4 class="text-5xl md:text-8xl font-black tracking-tighter mb-10 leading-none">READY TO <br><span
+                            class="text-blue-500">UPSCALE?</span></h4>
+                    <p class="max-w-sm text-sm opacity-50 mb-10">Currently accepting new partners for 2026. Let's build
+                        something that moves the needle.</p>
+                    <a href="mailto:hello@upsaclify.com"
+                        class="text-xl font-bold border-b-2 border-blue-500 pb-2 hover:text-blue-400 transition-all inline-block group">
+                        hello@upsaclify.com
+                        <i
+                            class="fa-solid fa-arrow-right ml-3 -rotate-45 group-hover:rotate-0 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 opacity-70">
+                    <div class="reveal" style="transition-delay: 200ms;">
+                        <h5 class="text-[10px] uppercase tracking-widest font-black opacity-30 mb-8">Navigation</h5>
+                        <ul class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                            <li><a href="#" class="hover:text-blue-400 transition">Case Studies</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">Services</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">Methodology</a></li>
+                        </ul>
+                    </div>
+                    <div class="reveal" style="transition-delay: 400ms;">
+                        <h5 class="text-[10px] uppercase tracking-widest font-black opacity-30 mb-8">Social</h5>
+                        <ul class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                            <li><a href="#" class="hover:text-blue-400 transition">LinkedIn</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">GitHub</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">Twitter</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-white/5 opacity-20 text-[9px] uppercase tracking-[0.5em] font-black">
+                <p>© 2026 Upsaclify Agency. Karachi, Pakistan.</p>
+                <p class="mt-4 md:mt-0">Designed for performance.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

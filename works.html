@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upsaclify | Works</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body class="select-none">
+
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+    <div class="grain"></div>
+
+
+        <header id="nav-placeholder"></header>
+
+
+
+    <section
+        class="relative min-h-[70vh] flex flex-col justify-end bg-[#050505] px-6 md:px-24 pb-20 overflow-hidden border-b border-white/5">
+
+        <div class="absolute inset-0 opacity-[0.02] pointer-events-none"
+            style="background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 100px 100px;">
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full relative z-10">
+
+            <div class="gsap-reveal mb-8 opacity-0">
+                <span class="text-[10px] uppercase tracking-[0.6em] text-blue-400 font-black flex items-center">
+                    <span class="w-8 h-[1px] bg-blue-400 mr-4 line-grow"></span>
+                    Showcase 2024—2026
+                </span>
+            </div>
+
+            <div class="gsap-reveal opacity-0">
+                <h1 class="text-6xl md:text-9xl font-black tracking-tighter leading-[0.85] mb-12">
+                    CRAFTING <br> <span class="text-white/20 italic">DIGITAL EDGE.</span>
+                </h1>
+            </div>
+
+            <div class="gsap-reveal flex flex-wrap items-center gap-4 border-t border-white/10 pt-12 opacity-0">
+                <span class="text-[9px] uppercase tracking-[0.3em] font-black opacity-30 mr-4">Filter by:</span>
+
+                <button
+                    class="filter-btn active-filter px-6 py-2 rounded-full border border-blue-500 text-blue-400 text-[10px] uppercase tracking-widest font-black hover:bg-blue-500 hover:text-white transition-all"
+                    data-filter="all">
+                    All Projects
+                </button>
+
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border border-white/10 text-white/40 text-[10px] uppercase tracking-widest font-black hover:border-white/40 hover:text-white transition-all"
+                    data-filter="development">
+                    Web Development
+                </button>
+
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border border-white/10 text-white/40 text-[10px] uppercase tracking-widest font-black hover:border-white/40 hover:text-white transition-all"
+                    data-filter="designs">
+                    Website Designs
+                </button>
+
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border border-white/10 text-white/40 text-[10px] uppercase tracking-widest font-black hover:border-white/40 hover:text-white transition-all"
+                    data-filter="apps">
+                    App Designs
+                </button>
+
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border border-white/10 text-white/40 text-[10px] uppercase tracking-widest font-black hover:border-white/40 hover:text-white transition-all"
+                    data-filter="automation">
+                    Automation Blueprints
+                </button>
+
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border border-white/10 text-white/40 text-[10px] uppercase tracking-widest font-black hover:border-white/40 hover:text-white transition-all"
+                    data-filter="growth">
+                    PPC &amp; Growth
+                </button>
+            </div>
+        </div>
+
+        <div class="gsap-reveal opacity-0 absolute right-6 md:right-24 bottom-20 flex flex-col items-center space-y-4">
+            <span
+                class="text-[9px] uppercase tracking-[0.5em] rotate-90 mb-8 origin-center whitespace-nowrap opacity-20">Scroll
+                to Explore</span>
+            <div class="w-[1px] h-24 bg-white/20"></div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Check if GSAP is available
+            if (typeof gsap !== "undefined") {
+                const tl = gsap.timeline({
+                    defaults: { ease: "expo.out", duration: 1.5 }
+                });
+
+                // 1. Initial State: Pull everything down slightly
+                gsap.set(".gsap-reveal", { y: 60, opacity: 0 });
+
+                // 2. The Sequence
+                tl.to(".gsap-reveal", {
+                    y: 0,
+                    opacity: 1,
+                    stagger: 0.2, // Time between each element's appearance
+                    delay: 0.3
+                })
+                    .from(".line-grow", {
+                        width: 0,
+                        duration: 1,
+                        ease: "power2.inOut"
+                    }, "-=1"); // Starts while header is appearing
+
+            } else {
+                // Fallback if GSAP fails to load
+                document.querySelectorAll('.gsap-reveal').forEach(el => el.style.opacity = "1");
+            }
+        });
+    </script>
+
+
+    <section class="relative z-10 bg-[#050505] py-20 px-6 md:px-24">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+                <div class="project-card reveal group" data-category="development">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-zinc-900 border border-white/5">
+                        <img src="banner-6.jpg" alt="Metro Car Service"
+                            class="w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+
+                        <div
+                            class="absolute top-6 left-6 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Django</span>
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Google
+                                Ads API</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Metro Car Detroit</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Full-Stack Infrastructure & PPC</p>
+                        </div>
+                        <a href="#"
+                            class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-blue-500 hover:border-blue-500 transition-all group/btn">
+                            <i
+                                class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://ramzalnoordocs.com/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-sky-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-sky-500/40 transition-all">
+                        <img src="portfolio-logos/ramzalnoor.png" alt="Ramzal Noor Docs"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-8 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-sky-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-sky-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://www.metrochauffeurs.com/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-blue-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-blue-500/40 transition-all">
+                        <img src="portfolio-logos/metrochauffeurs.png" alt="Metro Chauffeurs"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-8 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-blue-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-blue-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://therootsdigital.com/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-emerald-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-emerald-500/40 transition-all">
+                        <img src="portfolio-logos/rootsdigital.png" alt="The Roots Digital"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-8 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-emerald-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-emerald-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://www.learnandgrowdigital.org/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-purple-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-purple-500/40 transition-all">
+                        <img src="portfolio-logos/learnandgrow.webp" alt="Learn and Grow Digital"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-8 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-purple-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-purple-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://metroairportcab.com/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-amber-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-amber-500/40 transition-all">
+                        <img src="portfolio-logos/metroairportcab.jpg" alt="Metro Airport Cab"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-8 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-amber-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-amber-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://bhaijeeaffan.github.io/chicx/#/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-rose-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-rose-500/40 transition-all">
+                        <img src="portfolio-logos/chicx.svg" alt="Chicx"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-12 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-rose-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-rose-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://bhaijeeaffan.github.io/harmony-chauffeur-dubai/#/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-amber-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-amber-500/40 transition-all">
+                        <img src="portfolio-logos/harmony.svg" alt="Harmony Chauffeur Dubai"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-12 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-amber-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-amber-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://bhaijeeaffan.github.io/verzelo/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-violet-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-violet-500/40 transition-all">
+                        <img src="portfolio-logos/verzelo.png" alt="Verzelo"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-12 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-violet-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-violet-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="development">
+                    <a href="https://bhaijeeaffan.github.io/life-cure-gas/" target="_blank" rel="noopener noreferrer"
+                        class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-cyan-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-cyan-500/40 transition-all">
+                        <img src="portfolio-logos/lifecure.png" alt="Life Cure Gas"
+                            class="absolute inset-0 z-0 h-full w-full object-contain p-12 opacity-90 transition-transform duration-500 group-hover:scale-105">
+                        <div class="relative z-10 flex justify-between items-center w-full">
+                            <span class="text-[9px] uppercase tracking-[0.4em] text-cyan-400 font-bold">Web Development</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100 group-hover:text-cyan-400 transition-all"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card reveal group" data-category="designs">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-violet-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-violet-500/40 transition-all">
+                        <img src="portfolio-images/webdesign-saas.jpg" alt="Nimbus SaaS Landing" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-violet-400 font-bold">Website Design</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Figma</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Design System</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Nimbus SaaS Landing</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">SaaS Website UI/UX</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-violet-500 hover:border-violet-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="designs">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-amber-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-amber-500/40 transition-all">
+                        <img src="portfolio-images/webdesign-restaurant.jpg" alt="Ember &amp; Oak Dining" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-amber-400 font-bold">Website Design</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Figma</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Brand Identity</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Ember &amp; Oak Dining</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Restaurant Website Design</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-amber-500 hover:border-amber-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="designs">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-rose-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-rose-500/40 transition-all">
+                        <img src="portfolio-images/webdesign-ecommerce.jpg" alt="Velour Fashion Store" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-rose-400 font-bold">Website Design</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Responsive</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Shopify UI</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Velour Fashion Store</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">E-commerce Website Design</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-rose-500 hover:border-rose-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="apps" style="transition-delay: 200ms;">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-zinc-900 border border-white/5">
+                        <img src="banner-3.jpg" alt="Audio App"
+                            class="w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+
+                        <div
+                            class="absolute top-6 left-6 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">React
+                                Native</span>
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Expo</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">SonicStream UI</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Mobile Audio Engine</p>
+                        </div>
+                        <a href="#"
+                            class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-purple-500 hover:border-purple-500 transition-all group/btn">
+                            <i
+                                class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="apps">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-indigo-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-indigo-500/40 transition-all">
+                        <img src="portfolio-images/app-ridebooking.jpg" alt="" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-indigo-400 font-bold">App Design</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Figma</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">React Native</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">RideLink Booking App</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Ride Booking UI/UX</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-indigo-500 hover:border-indigo-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="apps">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-pink-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-pink-500/40 transition-all">
+                        <img src="portfolio-images/app-fitness.jpg" alt="" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-pink-400 font-bold">App Design</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Expo</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Prototyping</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">FitPulse Tracker</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Health & Fitness App</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-pink-500 hover:border-pink-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="automation">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-zinc-900 border border-white/5">
+                        <img src="bannerr.png" alt="FinTech"
+                            class="w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+
+                        <div
+                            class="absolute top-6 left-6 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Python</span>
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Sheets
+                                API</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">PSX Portfolio</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Stock Market Automation</p>
+                        </div>
+                        <a href="#"
+                            class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-orange-500 hover:border-orange-500 transition-all group/btn">
+                            <i
+                                class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="automation">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-orange-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-orange-500/40 transition-all">
+                        <img src="portfolio-images/automation-crm.jpg" alt="" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-orange-400 font-bold">Automation Blueprint</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">n8n</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">HubSpot</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Lead-to-CRM Pipeline</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Lead Capture Automation</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-orange-500 hover:border-orange-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="automation">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-yellow-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-yellow-500/40 transition-all">
+                        <img src="portfolio-images/automation-invoice.jpg" alt="" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-yellow-400 font-bold">Automation Blueprint</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Zapier</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Google Sheets</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Invoice &amp; Reporting Flow</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Finance Ops Automation</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-yellow-500 hover:border-yellow-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="growth" style="transition-delay: 200ms;">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-zinc-900 border border-white/5">
+                        <img src="banner-5.jpg" alt="B2B Strategy"
+                            class="w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+
+                        <div
+                            class="absolute top-6 left-6 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">SEO</span>
+                            <span
+                                class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Local
+                                GMB</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">The Image Solutions</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">B2B Lead Generation</p>
+                        </div>
+                        <a href="#"
+                            class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-green-500 hover:border-green-500 transition-all group/btn">
+                            <i
+                                class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="growth">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-green-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-green-500/40 transition-all">
+                        <img src="portfolio-images/ppc-googleads.jpg" alt="" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-green-400 font-bold">PPC Campaign</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Google Ads</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">GA4</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Airport Transfer Google Ads</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">High-Intent Search PPC</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-green-500 hover:border-green-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal group" data-category="growth">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-teal-950 via-zinc-900 to-zinc-950 border border-white/5 p-8 flex flex-col justify-between group-hover:border-teal-500/40 transition-all">
+                        <img src="portfolio-images/growth-localseo.jpg" alt="" class="absolute inset-0 z-0 w-full h-full object-cover opacity-50 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40"></div>
+                        <span class="relative z-10 text-[9px] uppercase tracking-[0.4em] text-teal-400 font-bold">Growth Strategy</span>
+                        <div class="relative z-10 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Meta Ads</span>
+                            <span class="px-3 py-1 bg-black/80 backdrop-blur-md border border-white/10 text-[8px] uppercase tracking-widest font-bold">Local SEO</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-between items-start">
+                        <div>
+                            <h4 class="text-2xl font-black tracking-tighter mb-2">Local Services Growth Sprint</h4>
+                            <p class="text-xs opacity-40 uppercase tracking-[0.2em]">Local SEO &amp; Meta Ads</p>
+                        </div>
+                        <a href="#" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-teal-500 hover:border-teal-500 transition-all group/btn">
+                            <i class="fa-solid fa-arrow-right -rotate-45 group-hover/btn:rotate-0 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-10 bg-[#080808] py-32 px-6 md:px-24 border-t border-white/5 overflow-hidden">
+        
+        <div class="absolute top-0 right-0 p-24 opacity-[0.03] select-none pointer-events-none">
+            <i class="fa-solid fa-chart-area text-[30vw]"></i>
+        </div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            
+            <div class="reveal mb-24">
+                <h2 class="text-[10px] uppercase tracking-[0.8em] text-blue-500 font-black mb-8">Metrics of Success</h2>
+                <h3 class="text-4xl md:text-7xl font-black tracking-tighter leading-none uppercase">
+                    SYSTEMIC <br> <span class="text-white/20 italic">TRANSFORMATION.</span>
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-white/[0.02] border border-white/5 p-8 md:p-12 rounded-3xl backdrop-blur-sm">
+                        <div class="flex justify-between items-end mb-12">
+                            <div>
+                                <h4 class="text-xs font-black uppercase tracking-widest text-blue-400 mb-2">Lead Velocity Index</h4>
+                                <p class="text-[10px] opacity-30 uppercase tracking-[0.2em]">Post-Integration Scaling (24 Month Average)</p>
+                            </div>
+                            <span class="text-2xl font-black tracking-tighter">+312%</span>
+                        </div>
+
+                        <div class="space-y-8">
+                            <div class="space-y-2 group">
+                                <div class="flex justify-between text-[9px] uppercase tracking-widest font-black opacity-40">
+                                    <span>Legacy Infrastructure</span>
+                                    <span>Baseline</span>
+                                </div>
+                                <div class="w-full h-1 bg-white/5 rounded-full overflow-hidden">
+                                    <div class="h-full bg-white/20 w-[30%] transition-all duration-1000 group-hover:bg-white/40"></div>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 group">
+                                <div class="flex justify-between text-[9px] uppercase tracking-widest font-black text-blue-500">
+                                    <span>Upsaclify Full-Stack</span>
+                                    <span>Optimization Peak</span>
+                                </div>
+                                <div class="w-full h-1 bg-blue-500/10 rounded-full overflow-hidden">
+                                    <div class="h-full bg-blue-500 w-[94%] transition-all duration-1000 group-hover:shadow-[0_0_20px_rgba(59,130,246,0.5)]"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-16 pt-8 border-t border-white/5 flex flex-wrap gap-8 opacity-40">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-bolt-lightning text-blue-500"></i>
+                                <span class="text-[8px] uppercase tracking-[0.3em] font-black">Fast Execution</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-shield-check text-green-500"></i>
+                                <span class="text-[8px] uppercase tracking-[0.3em] font-black">Zero Leakage</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-microchip text-purple-500"></i>
+                                <span class="text-[8px] uppercase tracking-[0.3em] font-black">Bespoke Logic</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 space-y-12 reveal" style="transition-delay: 300ms;">
+                    <div>
+                        <h4 class="text-lg font-black tracking-tighter uppercase mb-4">Lead Generation Engine</h4>
+                        <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest">
+                            We replaced fragmented manual processes with automated Google Ads API connectors, driving acquisition costs down by 40% while doubling contact volume.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-lg font-black tracking-tighter uppercase mb-4">Mobile-First Reliability</h4>
+                        <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-widest">
+                            Our React Native deployments ensure that service providers remain connected to their clients with zero latency, even in high-traffic UK metropolitan areas.
+                        </p>
+                    </div>
+
+                    <div class="pt-8">
+                        <a href="service.html" class="inline-block text-[10px] uppercase tracking-[0.5em] font-black border-b-2 border-blue-500 pb-2 hover:tracking-[0.8em] transition-all">
+                            How We Deploy This →
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="relative z-10 bg-[#050505] py-32 px-6 md:px-24">
+        <div class="max-w-7xl mx-auto border-t border-white/5 pt-32">
+
+            <div class="reveal text-center">
+                <h4 class="text-[10px] uppercase tracking-[0.8em] text-blue-500 font-black mb-8">Next Step</h4>
+                <h2 class="text-5xl md:text-8xl font-black tracking-tighter leading-[0.9] mb-12">
+                    HAVE A PROJECT <br> <span class="text-white/20">IN MIND?</span>
+                </h2>
+
+                <div class="flex flex-col md:flex-row justify-center items-center gap-8 mt-16">
+                    <a href="mailto:hello@upsaclify.com"
+                        class="px-12 py-6 bg-white text-black text-[10px] uppercase tracking-[0.4em] font-black hover:bg-blue-500 hover:text-white transition-all duration-500 rounded-full">
+                        Start a Conversation
+                    </a>
+                    <a href="#"
+                        class="group flex items-center space-x-4 text-[10px] uppercase tracking-[0.4em] font-black opacity-50 hover:opacity-100 transition-opacity">
+                        <span>Book a Discovery Call</span>
+                        <i class="fa-solid fa-arrow-right -rotate-45 group-hover:rotate-0 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="relative z-10 bg-[#050505] py-32 px-6 md:px-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="flex flex-col lg:flex-row justify-between items-start gap-20">
+
+                <div class="flex-1 reveal">
+                    <h2 class="text-[10px] uppercase tracking-[0.6em] text-blue-400 font-black mb-8">Performance Logic
+                    </h2>
+                    <h3 class="text-4xl md:text-6xl font-black tracking-tighter leading-none mb-10">
+                        WE DON'T JUST BUILD. <br> <span class="text-white/20">WE OPTIMIZE.</span>
+                    </h3>
+                    <p class="max-w-md text-sm opacity-50 leading-relaxed mb-12">
+                        Every project in this showcase was built with a specific ROI target. Whether it’s a chauffeur
+                        booking engine in Detroit or a stock tracker in Karachi, we focus on the intersection of clean
+                        code and high-intent conversion.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-5 py-2 rounded-full border border-white/10 text-[9px] uppercase tracking-widest font-black opacity-40 hover:opacity-100 hover:border-blue-500 transition-all cursor-default">High-Latency
+                            Optimization</span>
+                        <span
+                            class="px-5 py-2 rounded-full border border-white/10 text-[9px] uppercase tracking-widest font-black opacity-40 hover:opacity-100 hover:border-purple-500 transition-all cursor-default">Custom
+                            API Integration</span>
+                        <span
+                            class="px-5 py-2 rounded-full border border-white/10 text-[9px] uppercase tracking-widest font-black opacity-40 hover:opacity-100 hover:border-green-500 transition-all cursor-default">Conversion
+                            Architecture</span>
+                    </div>
+                </div>
+
+                <div class="flex-1 w-full reveal" style="transition-delay: 300ms;">
+                    <div class="space-y-6">
+                        <div
+                            class="p-8 bg-white/[0.02] border border-white/5 hover:border-blue-500/30 transition-all group">
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="text-xs font-black text-blue-500">01</span>
+                                <i
+                                    class="fa-solid fa-code-branch opacity-20 group-hover:rotate-12 transition-transform"></i>
+                            </div>
+                            <h4 class="text-lg font-bold uppercase tracking-widest mb-2">Technical Audit</h4>
+                            <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-wider">We analyze your
+                                stack to eliminate bottlenecks before a single line of code is written.</p>
+                        </div>
+
+                        <div
+                            class="p-8 bg-white/[0.02] border border-white/5 hover:border-green-500/30 transition-all group">
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="text-xs font-black text-green-500">02</span>
+                                <i
+                                    class="fa-solid fa-chart-line opacity-20 group-hover:translate-x-1 transition-transform"></i>
+                            </div>
+                            <h4 class="text-lg font-bold uppercase tracking-widest mb-2">Growth Deployment</h4>
+                            <p class="text-[11px] opacity-40 leading-relaxed uppercase tracking-wider">Synchronized
+                                Google Ads and SEO strategies that feed directly into your new infrastructure.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="relative z-10 bg-[#050505] py-20 overflow-hidden border-t border-white/5">
+        <div class="flex items-center whitespace-nowrap">
+            <div
+                class="flex animate-ticker space-x-20 items-center opacity-20 hover:opacity-100 transition-opacity duration-700">
+                <span class="text-4xl md:text-6xl font-black tracking-tighter uppercase italic">Metro Car Detroit</span>
+                <span class="w-3 h-3 bg-blue-500 rounded-full"></span>
+                <span class="text-4xl md:text-6xl font-black tracking-tighter uppercase italic">The Image
+                    Solutions</span>
+                <span class="w-3 h-3 bg-purple-500 rounded-full"></span>
+                <span class="text-4xl md:text-6xl font-black tracking-tighter uppercase italic">SonicStream UI</span>
+                <span class="w-3 h-3 bg-green-500 rounded-full"></span>
+                <span class="text-4xl md:text-6xl font-black tracking-tighter uppercase italic">PSX Portfolio</span>
+                <span class="w-3 h-3 bg-orange-500 rounded-full"></span>
+                <span class="text-4xl md:text-6xl font-black tracking-tighter uppercase italic">Metro Car Detroit</span>
+                <span class="w-3 h-3 bg-blue-500 rounded-full"></span>
+                <span class="text-4xl md:text-6xl font-black tracking-tighter uppercase italic">The Image
+                    Solutions</span>
+            </div>
+        </div>
+    </section>
+
+    <section
+        class="relative z-10 bg-black py-40 px-6 md:px-24 flex items-center justify-center text-center overflow-hidden">
+        <div class="absolute w-[800px] h-[800px] bg-blue-600/5 rounded-full blur-[150px] -bottom-1/2"></div>
+
+        <div class="max-w-4xl relative z-10">
+            <div class="reveal mb-12">
+                <h2 class="text-5xl md:text-8xl font-black tracking-tighter leading-[0.85] mb-12">
+                    READY TO <br> <span class="text-blue-500">UPSCALE</span> YOUR <br> <span
+                        class="text-white/20 italic">INFRASTRUCTURE?</span>
+                </h2>
+                <p class="text-[10px] uppercase tracking-[0.6em] font-bold opacity-40 mb-16 max-w-lg mx-auto">
+                    Currently accepting 2 new partners for Q2 2026. <br> Let's build your competitive advantage.
+                </p>
+
+                <div class="flex flex-col md:flex-row justify-center items-center gap-10">
+                    <a href="mailto:hello@upsaclify.com"
+                        class="px-14 py-7 bg-white text-black text-[10px] uppercase tracking-[0.4em] font-black hover:bg-blue-600 hover:text-white transition-all duration-500 rounded-full hover:scale-110">
+                        Start a Project
+                    </a>
+                    <a href="#"
+                        class="group text-[10px] uppercase tracking-[0.4em] font-black opacity-50 hover:opacity-100 transition-all flex items-center gap-4">
+                        <span>Book a Discovery Call</span>
+                        <i class="fa-solid fa-arrow-right -rotate-45 group-hover:rotate-0 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="relative z-10 bg-[#080808] pt-32 pb-12 px-6 md:px-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-20 mb-24 reveal">
+                <div>
+                    <h4 class="text-5xl md:text-8xl font-black tracking-tighter mb-10 leading-none">READY TO <br><span
+                            class="text-blue-500">UPSCALE?</span></h4>
+                    <p class="max-w-sm text-sm opacity-50 mb-10">Currently accepting new partners for 2026. Let's build
+                        something that moves the needle.</p>
+                    <a href="mailto:hello@upsaclify.com"
+                        class="text-xl font-bold border-b-2 border-blue-500 pb-2 hover:text-blue-400 transition-all inline-block group">
+                        hello@upsaclify.com
+                        <i
+                            class="fa-solid fa-arrow-right ml-3 -rotate-45 group-hover:rotate-0 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 opacity-70">
+                    <div class="reveal" style="transition-delay: 200ms;">
+                        <h5 class="text-[10px] uppercase tracking-widest font-black opacity-30 mb-8">Navigation</h5>
+                        <ul class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                            <li><a href="#" class="hover:text-blue-400 transition">Case Studies</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">Services</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">Methodology</a></li>
+                        </ul>
+                    </div>
+                    <div class="reveal" style="transition-delay: 400ms;">
+                        <h5 class="text-[10px] uppercase tracking-widest font-black opacity-30 mb-8">Social</h5>
+                        <ul class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                            <li><a href="#" class="hover:text-blue-400 transition">LinkedIn</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">GitHub</a></li>
+                            <li><a href="#" class="hover:text-blue-400 transition">Twitter</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-white/5 opacity-20 text-[9px] uppercase tracking-[0.5em] font-black">
+                <p>© 2026 Upsaclify Agency. Karachi, Pakistan.</p>
+                <p class="mt-4 md:mt-0">Designed for performance.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
